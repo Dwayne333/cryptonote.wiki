@@ -1,0 +1,2 @@
+Welcome to the cryptodal wiki!
+Thought of an idea to create a coin that can be implemented into the construction industry. Right now I am currently running a Construction Roofing company, but have always been interested in developing software. I have just started to dip into this world again after 30 yrs. So bare with me and I'll see what I can come with. Any suggestions or any kind of help and ideas  will be much appreciated. Thanks in advance. 
